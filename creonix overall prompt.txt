@@ -1,0 +1,676 @@
+Editing Hub 2.0 is a professional social networking platform for content creators and clients,
+combining the visual engagement of Instagram with the professional networking and hiring model of
+LinkedIn. - UI/UX: Instagram-like feed, explore, posts, and profiles. - Functional Model:
+LinkedIn-inspired professional connections, collaborations, and hiring. - Purpose: Enable creators
+to showcase work, clients to discover talent, and both to collaborate seamlessly with pavement integration
+
+where the pavements handled by users , when a user hires a person , both have to do security deposit to the website which is managed by admin , after the project submission the security deposit is returned who hired , the user who hired will pay another half. 20 percent of the pavement will be taken by the platform.
+
+Tech Stack
+
+Frontend: React + css
+Backend: Node.js + Express.js
+Database: MongoDB (with Mongoose ORM)
+Authentication: JWT + bcrypt
+Real-Time: Socket.io (chat, notifications)
+Media Storage: Cloudinary or AWS S3
+Deployment: Vercel (frontend) + Render/Netlify (backend) + MongoDB Atlas
+
+ Notifications
+
+Emit events for likes, comments, hire requests etc
+Display via toast or notification bell
+
+HASHTAGS
+
+#ContentCreation
+#VideoEditing
+#PhotoEditing
+#ContentWriting
+#GraphicDesign
+#DigitalCreators
+#ReelsEditing
+#YouTubeEditing
+#SocialMediaContent
+#CreativeProfessionals  ETC.. 
+
+USER MODULE
+
+1.HOME PAGE
+
+It is the welcome page with 2 buttons . 
+	.get started(which redirects to signup page)
+	.login(which redirects to login page)
+the theme is like , the homepage must represent what is this website about ? what features it have ? what problem we are solving ?
+the website must look attractive , professional with satisfying animations and effects with proper alignments without any glitches.
+
+2.SIGNUP
+
+	'email
+	.password
+	.forgot password
+	'already have an account?login
+	.signup
+the styling should match the theme of the project , it must look professional and styling should sink with the overall styling of the website.
+>> include otp verification while signing up
+
+when a user signup , direct allocate role as user in the database 
+
+3.LOGIN 
+	.email
+	.password
+	.confirm password
+	.login button
+	.dont have an account?signup now
+the styling should match the theme of the project , it must look professional and styling should sink with the overall styling of the website.
+
+working:
+
+when a user fill his credentials , it checks the credentials , if correct it checks the role.
+		if the role is user , redirect to the User dashboard
+		if the role is admin , redirect to admin dashboard
+
+the admin credentials are directly inserted by the database admin with the role admin , there is no separate signup for the admin
+
+
+4.USER DASHBOARD
+
+the UI/UX is like somewhat Instagram and linked and make sure that the website should have its uniqueness , in design , colors and styling
+
+
+	.search bar(to search for  user profiles and match posts with hashtags . mainly used for exploring the posted content)
+	.profile icon(when clicked on this , it shows the logged in user profile and the posts they made like Instagram shows. but in a unique and attractive way)
+	.posts feed (shows feed according to the content preferences in hashtags ,the user selected , matches the selected hashtags with posted content in the website and shows the 		 content , if not selected show random feed)
+	.creonix logo(make a logo and integrate in the site)
+	.new post(to create a post)
+	.post job(to post a job according to the user requierements )
+	.a dedicated button to watch posted video , like reels in Instagram
+	.job listings(jobs posted by every user will show here , and can be filtered according to categories)
+	.message option with a unique symbol for chatting
+	.manage posts(to manage the posted content and posted jobs , can be deleted or edited )
+	.hire now(upon clicking , shows the users who are open to hiring button is on , can be filtered as per categories and budget)
+	.settings
+
+5.settings 
+	.edit profile
+	.change password
+	.change content preferences
+	.open to hire (on off button)
+	.my pavements
+	.blocked accounts
+	.saved content
+	.logout
+	
+6.Search Page / Search Bar Functionality
+
+Search input field (text box)
+Recent searches
+Clear search history button
+Search results section (grid/list view)
+
+7.profile Page (when user clicks the profile icon)
+
+Sections & Fields:
+
+Profile Picture
+Username / Display Name
+Bio / Description
+Category (Editor, Photographer, Writer, etc.)
+Skills / Hashtags used
+Portfolio section (images, videos)
+Posts created by the user
+Followers / Following (optional)
+Edit Profile button
+Contact / Message button
+
+8. Posts Feed Page (Home Feed)
+
+Fields Based on Hashtags or Preferences:
+Post creator info (name + profile pic)
+Post content (image, video, text)
+Hashtags used in post
+Like, comment, hire now
+Save post option
+
+show the post in a unique way with attractive and professional styling
+
+9. New Post Page
+
+Fields Required:
+
+Post Title (optional)
+Description / Caption
+Upload options:
+Image
+Video
+Select Hashtags (tags/chips)
+Category (Photo, Video, Writing, Design, etc.)
+Post Button
+
+10.Post Job Page
+
+Fields Required:
+
+Job Title
+Description
+Required Skills / Hashtags
+Category (editing, writing, photography, etc.)
+Budget Range (min-max / fixed price)
+Duration (one-time, weekly, monthly, freelance)
+Deadline
+Attachments (optional)
+Post Job Button
+
+11.Reels / Short Video Watch Page
+
+Fields & UI Elements:
+
+Full-screen video player
+Creator profile 
+Caption & hashtags
+Like / Comment / Save
+Swipe up/down navigation
+Report button 
+
+12.Job Listings Page
+
+Fields & Filters:
+
+Budget
+Category
+Posted by
+Filters:
+Budget
+Category/work type
+Freelance / Full-time
+Search bar for job titles or hashtags
+Apply / Message button
+
+note: as per the job post form , include of any edit both post job and job lisitng and make them sync
+
+13.Messaging Page
+
+Fields & UI:
+
+Chat list sidebar (recent chats)
+
+Chat window:
+
+User profile name + profile pic
+Message input box
+Emoji button
+File upload (images/videos)
+Send button
+Online/offline status
+Typing indicator
+
+13.. Manage Posts Page
+
+Fields:
+
+List of user’s uploaded posts
+Hashtags used
+
+Actions for each post:
+
+Edit
+Delete
+Jobs posted by user with:
+
+Title
+Status (open/closed)
+Edit/Delete options
+
+14. Hire Now Page
+
+Fields & Filters:
+
+List/grid of users open for hiring:
+Profile pic
+Username
+Category
+Skill tags
+Budget range
+
+Filters:
+
+Budget
+Skill/Category
+Hire / Message button
+
+USER-SIDE REPORT OPTIONS
+
+Users should be able to report:
+
+✅ 1. Report a Post
+
+Options while reporting a post:
+
+Spam or misleading content
+Copyright violation
+Hate speech or harassment
+Explicit / inappropriate content
+Fake work / scam
+Violence or abusive behavior
+Others (text box)
+
+✅ 2. Report a User Profile
+
+Reasons:
+
+Fake identity
+
+Fraud / payment scam
+Offensive behavior
+Posting illegal content
+Privacy violation
+Others
+
+✅ 3. Report a Job Post
+
+Reasons:
+
+Fake / misleading job
+Scam / advance payment issue
+Abuse or harassment
+Irrelevant / wrong category
+Others(message like inbox opened to type and report
+
+✅ 4. Report a Chat / Message
+
+Reasons:
+
+Harassment or abuse
+Scam or spam messages
+Sharing illegal content
+Threats or blackmail
+Unwanted sexual content
+
+
+>>when viewing a profile or content include a dedicated report button
+>>take inspiration from Instagram and linked in but dont make it like clone of Instagram and linked in or any other
+
+
+ADMIN MODULE
+
+
+
+✅ USER-SIDE REPORT OPTIONS
+
+Users should be able to report:
+
+✅ 1. Report a Post
+
+Options while reporting a post:
+
+Spam or misleading content
+
+Copyright violation
+
+Hate speech or harassment
+
+Explicit / inappropriate content
+
+Fake work / scam
+
+Violence or abusive behavior
+
+Others (text box)
+
+✅ 2. Report a User Profile
+
+Reasons:
+
+Fake identity
+
+Fraud / payment scam
+
+Offensive behavior
+
+Posting illegal content
+
+Impersonation
+
+Privacy violation
+
+Others
+
+✅ 3. Report a Job Post
+
+Reasons:
+
+Fake / misleading job
+
+Unfair budget
+
+Scam / advance payment issue
+
+Abuse or harassment
+
+Irrelevant / wrong category
+
+Others
+
+✅ 4. Report a Chat / Message
+
+Reasons:
+
+Harassment or abuse
+
+Scam or spam messages
+
+Sharing illegal content
+
+Threats or blackmail
+
+Unwanted sexual content
+
+Others
+
+✅ ADMIN-SIDE REPORT MANAGEMENT PANEL
+
+Admin should have a dedicated section: "Reports & Complaints"
+
+📌 Report Types:
+
+Reported Posts
+
+Reported Users
+
+Reported Jobs
+
+Reported Chats
+
+Payment/Fraud Complaints
+
+Each report record should include:
+
+Report ID
+
+Reported By (User Name / ID)
+
+Reported Content/User
+
+Reason
+
+Category
+
+Date & Time
+
+Status (Pending / Under Review / Resolved / Rejected)
+
+Action Buttons
+
+✅ ADMIN ACTIONS
+
+Admin can take actions like:
+
+Review Content/User
+
+Warning Message
+
+Suspend/Block User
+
+Remove Post
+
+Delete Job Listing
+
+Restrict Messaging
+
+Ban Temporary/Permanent
+
+Resolve & Close Report
+
+✅ OPTIONAL ENHANCEMENTS
+
+To make the reporting system strong:
+
+One-click "Report" button on every post/profile/job/chat
+
+Allow users to attach screenshot (optional)
+
+Anonymous reporting
+
+Auto-flag posts with multiple reports
+
+Notification to admin dashboard when new report comes
+
+Status shown to user: “Reported Successfully”
+
+If you want, I can now:
+✅ Design the database structure
+✅ Create the report model & API
+✅ Add frontend components (React UI)
+✅ Build admin report dashboard
+
+Tell me which one you need next!
+
+You said:
+
+i want a admin module where , the user can review posts , jobs , reported content reported content , the admin can delete posts and jobs of any user , manages pavements too. solved reports , reports received , can be able to ban and unban users , remove content , reported jobs ,reported users, pavement management, job management, posts management, user management , reported messages , can be able mail about the activity like reports , likes etc to a particular , mails of every user will be visible
+
+✅ ADMIN MODULE – COMPLETE FEATURE SET
+
+✅ 1. Admin Dashboard (Overview Panel)
+
+Shows quick platform insights:
+
+Total Users
+Total Posts
+Total Jobs
+Total Pavements (Payments with Deposits)
+Active Reports (Pending / Solved)
+Banned Users Count
+Recent Activities (new posts, hires, reports)
+
+✅ 2. User Management
+
+Admin can:
+
+View all users (with email, role, status)
+Ban / Unban users
+Delete user accounts
+View user activity history
+See all email IDs
+Send email to any user from dashboard
+Reset passwords (if needed)
+View pavements/payments done by that user
+
+✅ 3. Post Management
+
+Admin can:
+
+View all posts (images, videos, captions)
+
+Filter by:
+
+Latest
+Reported
+User
+Hashtags
+Delete or Remove any post
+Close/resolve a report linked to it
+Warn the posting user
+
+✅ 4. Job Management
+
+Admin can:
+
+View all job listings
+
+Filter by:
+
+Open jobs
+Closed jobs
+Reported jobs
+Edit or Delete any job
+Suspend job visibility
+View who posted and who applied
+Manage project disputes
+
+✅ 5. Reported Content Management
+
+Separate sections for each type:
+
+🔹 a) Reported Posts
+
+View post + report reason
+
+Delete post
+Warn or block user
+Mark report as resolved
+
+🔹 b) Reported Users
+
+View reported user profile
+Ban / Temporary suspend
+Clear or resolve issue
+
+🔹 c) Reported Jobs
+
+Remove / Edit / Suspend job
+Block spam job posters
+
+🔹 d) Reported Messages
+
+View chat snippet
+Block user / delete messages
+Warn both parties if needed
+
+✅ 6. Pavement (Payment) Management
+
+Admin can handle the secure deposit system:
+View all deposits (security amounts)
+Track payments made between users
+Release or hold deposits
+Dispute resolution panel
+Track 20% commission cuts
+Process refunds
+View transaction history
+Fields stored:
+Who hired
+Who was hired
+Amount deposited by both
+Final payable amount
+Platform commission
+Payment status (pending/completed/withheld)
+
+✅ 7. Reports Handling System
+
+Sections:
+
+Reports Received (Pending)
+Solved Reports
+Closed Reports
+Report History
+
+Actions:
+
+Delete reported content
+Warn users
+Block users
+Resolve with notes
+Forward to pavement/dispute module if money involved
+
+✅ 8. Email & Notifications Control
+
+Admin can:
+
+See all user emails
+Send warning mails
+Send report status mails
+Notify banned users
+Inform users about action taken
+Newsletter / updates emailing option
+Example email features:
+"Your post was removed"
+"You are banned for violating policy"
+"Your report has been reviewed"
+"Your project security deposit is released"
+
+✅ 9. Ban & Suspension Flexibility
+
+Admin can:
+
+Permanent ban
+Temporary ban (7 days, 30 days etc.)
+Remove content only
+Disable messaging
+Block job posting
+Limit posting features
+All ban actions are visible in user logs.
+
+✅ 10. Activity Logs
+
+For monitoring:
+Who posted what
+Who hired whom
+Reports received
+Deleted content
+Payment releases
+Login activity
+
+✅ 11. Search & Filter Everywhere
+
+Admin can quickly search:
+Users by email/name
+Posts by hashtags/content
+Jobs by title/user
+Reports by type/status
+Payments by user name
+Chats by username
+
+ADMIN MODULE
+│
+├── Dashboard (Stats + Quick Actions)
+│
+├── Users
+│   ├── View All
+│   ├── Ban / Unban
+│   ├── Mail User
+│   ├── Delete User
+│
+├── Posts
+│   ├── All Posts
+│   ├── Reported Posts
+│   ├── Delete Content
+│
+├── Jobs
+│   ├── All Jobs
+│   ├── Reported Jobs
+│   ├── Delete / Suspend
+│
+├── Pavements
+│   ├── Security Deposits
+│   ├── Release / Hold
+│   ├── Refund / Commission
+│
+├── Reports
+│   ├── Pending
+│   ├── Solved
+│   ├── Reported Users
+│   ├── Reported Messages
+│
+├── Messages Reports
+│   ├── View Chat
+│   ├── Block User
+│
+├── Email Panel
+│   ├── Send Mails
+│   ├── Templates
+│
+└── Logs & Settings
+
+
+.env 
+NODE_ENV=development
+PORT=5000
+MONGODB_URI=mongodb://localhost:27017/creonix
+JWT_SECRET=creonix-secret-key-20245
+JWT_EXPIRES_IN=7d
+
+
+
+
+before giving me the code , give me commands to create the project folder
+

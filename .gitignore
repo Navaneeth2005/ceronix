@@ -1,0 +1,91 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.zip
+# Build outputs
+/build
+/dist
+*.js.map
+*.css.map
+
+# Frontend specific
+/frontend/build
+/frontend/dist
+/frontend/.next
+/frontend/out
+
+# Backend specific
+/backend/dist
+/backend/build
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.eslintcache
+.prettierignore
+
+# OS files
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# package-lock and yarn.lock (optional - uncomment if needed)
+# package-lock.json
+# yarn.lock
+
+# Uploads and user-generated content
+/backend/uploads/*
+!/backend/uploads/.gitkeep
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.cache
+.parcel-cache
+.turbo
+.next
+dist/
+build/
+
+# Optional npm cache directory
+.npm
+
+# Output of 'npm pack'
+*.tgz
+
+# dotenv environment variables file
+.env*
+
+# Mac files
+.AppleDouble
+.LSOverride
+
+# Node-RED
+.node-red/
